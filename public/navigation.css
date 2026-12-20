@@ -1,0 +1,36 @@
+nav { display:flex; gap:clamp(14px,4vw,36px); padding-top:clamp(14px,2.6vh,34px) }
+nav a {
+  display:grid;
+  place-items:center;
+  min-height:44px;
+  min-width:44px;
+  font-size:15px;
+  color:var(--muted);
+  white-space:nowrap;
+}
+nav a:first-child { margin-left:-7px }
+nav a[aria-current] { color:var(--ink); text-decoration:underline; text-decoration-color:var(--ink); text-underline-offset:9px; text-decoration-thickness:2px }
+@media(max-width:500px) {
+  nav { justify-content:space-between; gap:0 }
+  nav a { font-size:14px }
+}
+
+nav { position:relative }
+nav a span { pointer-events:none }
+nav a:hover, nav a:focus-visible { color:var(--ink) }
+nav.enhanced a[aria-current] { text-decoration:none }
+.nav-line {
+  position:absolute;
+  left:0;
+  bottom:4px;
+  width:1px;
+  height:2px;
+  background:var(--ink);
+  transform-origin:left center;
+  pointer-events:none;
+}
+@media(prefers-reduced-motion:no-preference) {
+  nav a { transition:color .2s }
+}
+nav{border-bottom:1px solid var(--line);padding-bottom:12px}
+.nav-line{bottom:-1px}
