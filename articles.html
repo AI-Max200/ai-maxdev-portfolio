@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="MaxDev · AI 开发者 · 文章">
+<title>文章 · MaxDev</title>
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="navigation.css">
+<script defer src="vendor/gsap.min.js"></script>
+<script defer src="navigation.js"></script><script defer src="motion.js"></script>
+<script defer src="interactions.js"></script>
+</head>
+<body><header class="wrap"><nav id="nav" aria-label="主导航"><a href="index.html" ><span>首页</span></a><a href="about.html" ><span>关于我</span></a><a href="articles.html" aria-current="page"><span>文章</span></a><a href="projects.html" ><span>项目</span></a><a href="contact.html" ><span>联系我</span></a></nav>
+</header>
+<main class="wrap articles"><h1>文章</h1><div class="filters" hidden>
+ <input type="search" aria-label="搜索文章" placeholder="搜索文章或标签">
+ <select aria-label="文章分类"><option value="">全部分类</option><option>AI 项目开发</option><option>开发笔记</option></select>
+ </div><a class="story" data-category="AI 项目开发" href="post-document-qa.html"><div>
+ <div class="meta">AI 项目开发<span>示例</span></div>
+ <h3>AI 项目开发：从零搭建文档问答助手</h3><div class="tags"><span>RAG</span><span>文档问答</span></div></div></a><a class="story" data-category="开发笔记" href="post-motion.html"><div>
+ <div class="meta">开发笔记<span>示例</span></div>
+ <h3>极简主页里的动效，怎样才算刚好？</h3><div class="tags"><span>GSAP</span><span>交互设计</span></div></div></a><div class="empty" hidden><p role="status">没有匹配的文章</p><button>清空筛选</button></div></main>
+<footer class="wrap"><small>© MaxDev</small><a class="out" href="https://github.com/AI-Max200" target="_blank" rel="noopener noreferrer">GitHub</a></footer>
+</body></html>

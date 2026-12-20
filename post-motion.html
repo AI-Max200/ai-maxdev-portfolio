@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="MaxDev · AI 开发者 · 极简主页里的动效，怎样才算刚好？">
+<title>极简主页里的动效，怎样才算刚好？ · MaxDev</title>
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="navigation.css">
+<script defer src="vendor/gsap.min.js"></script>
+<script defer src="navigation.js"></script><script defer src="motion.js"></script>
+<script defer src="interactions.js"></script>
+</head>
+<body><header class="wrap"><nav id="nav" aria-label="主导航"><a href="index.html" ><span>首页</span></a><a href="about.html" ><span>关于我</span></a><a href="articles.html" aria-current="page"><span>文章</span></a><a href="projects.html" ><span>项目</span></a><a href="contact.html" ><span>联系我</span></a></nav>
+</header>
+<main class="wrap articles"><article class="reading"><a href="articles.html">← 全部文章</a>
+ <h1>极简主页里的动效，怎样才算刚好？</h1><div class="meta">开发笔记 · 示例文章</div>
+ <section><h3>先看静止画面</h3><p>在 AI MaxDev 的主页里，姓名、身份和一句理念构成完整的阅读顺序。关掉动画后，这三项内容依旧清晰，才有空间讨论动效。</p></section><section><h3>让距离决定反馈</h3><p>鼠标经过标题时，只让靠近指针的字母轻微抬起。用距离连续计算抬升幅度，可以避免指针从一个字母移到另一个字母时出现突兀跳动。</p></section><section><h3>把暂停当成一个阅读状态</h3><p>如果用户恰好在文字淡出时按下暂停，直接冻结时间轴会留下一句模糊的文字。先找到当前句子清晰可读的时间点，再暂停播放，就能让用户读完想看的内容。</p></section></article></main>
+<footer class="wrap"><small>© MaxDev</small><a class="out" href="https://github.com/AI-Max200" target="_blank" rel="noopener noreferrer">GitHub</a></footer>
+</body></html>
